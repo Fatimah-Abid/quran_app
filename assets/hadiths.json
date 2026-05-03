@@ -1,0 +1,185 @@
+{
+  "hadiths": [
+    {
+      "number": 1,
+      "english": "Actions are judged by intentions.",
+      "urdu": "اعمال کا دارومدار نیتوں پر ہے۔",
+      "reference": "Sahih al-Bukhari, Book 1, Hadith 1"
+    },
+    {
+      "number": 2,
+      "english": "The best among you are those who have the best manners.",
+      "urdu": "تم میں سب سے بہتر وہ ہے جس کے اخلاق سب سے اچھے ہوں۔",
+      "reference": "Sahih al-Bukhari, Book 73, Hadith 56"
+    },
+    {
+      "number": 3,
+      "english": "Paradise lies under the feet of your mother.",
+      "urdu": "جنت ماں کے قدموں تلے ہے۔",
+      "reference": "Sahih al-Bukhari, Book 73, Hadith 2"
+    },
+    {
+      "number": 4,
+      "english": "None of you truly believes until he loves for his brother what he loves for himself.",
+      "urdu": "تم میں سے کوئی مومن نہیں جب تک کہ وہ اپنے بھائی کے لیے وہی نہ چاہے جو اپنے لیے چاہتا ہے۔",
+      "reference": "Sahih al-Bukhari, Book 2, Hadith 12"
+    },
+    {
+      "number": 5,
+      "english": "The strong person is not the one who overcomes people by his strength, but the strong is the one who controls himself while in anger.",
+      "urdu": "طاقتور وہ نہیں جو دوسروں پر اپنی طاقت سے غالب آ جائے بلکہ طاقتور وہ ہے جو غصے کے وقت اپنے آپ کو قابو میں رکھے۔",
+      "reference": "Sahih al-Bukhari, Book 73, Hadith 135"
+    },
+    {
+      "number": 6,
+      "english": "Cleanliness is half of faith.",
+      "urdu": "صفائی ایمان کا نصف ہے۔",
+      "reference": "Sahih al-Bukhari, Book 2, Hadith 432"
+    },
+    {
+      "number": 7,
+      "english": "Seeking knowledge is an obligation upon every Muslim.",
+      "urdu": "علم حاصل کرنا ہر مسلمان پر فرض ہے۔",
+      "reference": "Sunan Ibn Majah"
+    },
+    {
+      "number": 8,
+      "english": "The best charity is that given when one is in need and struggling.",
+      "urdu": "سب سے بہتر صدقہ وہ ہے جو انسان اپنی ضرورت میں دے۔",
+      "reference": "Sahih al-Bukhari, Book 24, Hadith 507"
+    },
+    {
+      "number": 9,
+      "english": "The first matter that the slave will be brought to account for on the Day of Judgment is the prayer.",
+      "urdu": "قیامت کے دن بندے سے سب سے پہلے اس کا نماز پوچھا جائے گا۔",
+      "reference": "Sahih al-Bukhari, Book 10, Hadith 506"
+    },
+    {
+      "number": 10,
+      "english": "Whoever believes in Allah and the Last Day should honor his guest.",
+      "urdu": "جو اللہ اور قیامت کے دن پر ایمان رکھتا ہے اسے اپنے مہمان کی عزت کرنی چاہیے۔",
+      "reference": "Sahih al-Bukhari, Book 78, Hadith 142"
+    },
+    {
+      "number": 11,
+      "english": "The best of people are those that bring most benefit to the rest of mankind.",
+      "urdu": "لوگوں میں سب سے بہتر وہ ہے جو دوسروں کے لیے سب سے زیادہ فائدہ مند ہو۔",
+      "reference": "Sahih al-Bukhari, Book 78, Hadith 95"
+    },
+    {
+      "number": 12,
+      "english": "He who does not thank people, does not thank Allah.",
+      "urdu": "جو لوگوں کا شکر ادا نہیں کرتا وہ اللہ کا بھی شکر ادا نہیں کرتا۔",
+      "reference": "Sahih al-Bukhari, Book 76, Hadith 419"
+    },
+    {
+      "number": 13,
+      "english": "Verily, with every difficulty there is relief.",
+      "urdu": "یقیناً ہر مشکل کے ساتھ آسانی ہے۔",
+      "reference": "Sahih al-Bukhari, Book 76, Hadith 469"
+    },
+    {
+      "number": 14,
+      "english": "Whoever among you sees an evil, let him change it with his hand; if he cannot, then with his tongue; if he cannot, then with his heart.",
+      "urdu": "تم میں سے جو کوئی برائی دیکھے تو اسے ہاتھ سے روکے، اگر نہ کر سکے تو زبان سے، اگر وہ بھی نہ کر سکے تو دل سے۔",
+      "reference": "Sahih al-Bukhari, Book 49, Hadith 857"
+    },
+    {
+      "number": 15,
+      "english": "Every religion has a distinct characteristic, and the distinct characteristic of Islam is modesty.",
+      "urdu": "ہر دین کی ایک خاص پہچان ہوتی ہے اور اسلام کی پہچان حیا ہے۔",
+      "reference": "Sahih al-Bukhari, Book 73, Hadith 135"
+    },
+    {
+      "number": 16,
+      "english": "He is not a believer whose stomach is filled while the neighbor to his side goes hungry.",
+      "urdu": "وہ مومن نہیں جس کا پیٹ بھرا ہو اور اس کے پڑوسی کے پاس کھانے کو کچھ نہ ہو۔",
+      "reference": "Sahih al-Bukhari, Book 78, Hadith 137"
+    },
+    {
+      "number": 17,
+      "english": "Do you know what backbiting is? Mentioning about your brother that which he dislikes.",
+      "urdu": "کیا تم جانتے ہو غیبت کیا ہے؟ اپنے بھائی کے بارے میں وہ بات کرنا جو اسے ناپسند ہو۔",
+      "reference": "Sahih al-Bukhari, Book 78, Hadith 686"
+    },
+    {
+      "number": 18,
+      "english": "Allah will not be merciful to him who is not merciful to people.",
+      "urdu": "اللہ اس پر رحم نہیں کرتا جو لوگوں پر رحم نہیں کرتا۔",
+      "reference": "Sahih al-Bukhari, Book 73, Hadith 42"
+    },
+    {
+      "number": 19,
+      "english": "No one who has an atom’s weight of arrogance in his heart will enter Paradise.",
+      "urdu": "جو شخص اپنے دل میں ذرہ برابر بھی تکبر رکھے گا وہ جنت میں داخل نہیں ہوگا۔",
+      "reference": "Sahih al-Bukhari, Book 73, Hadith 135"
+    },
+    {
+      "number": 20,
+      "english": "Whoever fasts Ramadan out of faith and seeking reward, his past sins will be forgiven.",
+      "urdu": "جو ایمان اور ثواب کی نیت سے رمضان کا روزہ رکھے، اس کے پچھلے گناہ معاف کر دیے جاتے ہیں۔",
+      "reference": "Sahih al-Bukhari, Book 31, Hadith 125"
+    },
+    {
+      "number": 21,
+      "english": "Prayer in congregation is twenty-seven times superior to prayer performed individually.",
+      "urdu": "جماعت کے ساتھ نماز پڑھنا تنہا نماز پڑھنے سے ستائیس گنا بہتر ہے۔",
+      "reference": "Sahih al-Bukhari, Book 11, Hadith 618"
+    },
+    {
+      "number": 22,
+      "english": "Your smile for your brother is charity.",
+      "urdu": "اپنے بھائی کے لیے تمہاری مسکراہٹ صدقہ ہے۔",
+      "reference": "Jami` at-Tirmidhi"
+    },
+    {
+      "number": 23,
+      "english": "If you were to rely upon Allah with the reliance He is due, you would be given provision like the birds.",
+      "urdu": "اگر تم اللہ پر اس طرح بھروسہ کرو جس کا وہ مستحق ہے تو وہ تمہیں پرندوں کی طرح رزق دے گا۔",
+      "reference": "Jami` at-Tirmidhi"
+     
+    },
+    {
+      "number": 24,
+      "english": "Every son of Adam sins, and the best of those who sin are those who repent.",
+      "urdu": "آدم کے ہر بیٹے سے گناہ سرزد ہوتا ہے، اور گناہ گاروں میں بہترین وہ ہے جو توبہ کرے۔",
+      "reference": "Sahih al-Bukhari, Book 75, Hadith 319"
+    },
+    {
+      "number": 25,
+      "english": "Supplication is the essence of worship.",
+      "urdu": "دعا عبادت کا محور ہے۔",
+      "reference": "Jami` at-Tirmidhi"
+    },
+    {
+      "number": 26,
+      "english": "The best charity is giving water to drink.",
+      "urdu": "سب سے بہترین صدقہ پانی پلانا ہے۔",
+      "reference": "Sahih al-Bukhari, Book 24, Hadith 507"
+    },
+    {
+      "number": 27,
+      "english": "The best of you are those who learn the Quran and teach it.",
+      "urdu": "تم میں سب سے بہتر وہ ہے جو قرآن سیکھے اور سکھائے۔",
+      "reference": "Sahih al-Bukhari, Book 61, Hadith 546"
+    },
+    {
+      "number": 28,
+      "english": "The most beloved deeds to Allah are those that are most consistent, even if they are few.",
+      "urdu": "اللہ کے نزدیک سب سے محبوب عمل وہ ہیں جو مستقل ہوں اگرچہ وہ کم ہی کیوں نہ ہوں۔",
+      "reference": "Sahih al-Bukhari, Book 76, Hadith 469"
+    },
+    {
+      "number": 29,
+      "english": "He who does not show mercy to others will not be shown mercy.",
+      "urdu": "جو دوسروں پر رحم نہیں کرتا اس پر رحم نہیں کیا جائے گا۔",
+      "reference": "Sahih al-Bukhari, Book 73, Hadith 42"
+    },
+    {
+      "number": 30,
+      "english": "The best of people are those who are most beneficial to the people.",
+      "urdu": "لوگوں میں سب سے بہتر وہ ہے جو دوسروں کے لیے سب سے زیادہ فائدہ مند ہو۔",
+      "reference": "Sahih al-Bukhari, Book 78, Hadith 95"
+    }
+  ]
+}

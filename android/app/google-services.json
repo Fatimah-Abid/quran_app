@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "310978662376",
+    "project_id": "quran-6fade",
+    "storage_bucket": "quran-6fade.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:310978662376:android:ba25c516567f3c3d009e5d",
+        "android_client_info": {
+          "package_name": "com.example.quran_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAsb--v-nw2Bbil-GorDOm6AxALUQ94Z4g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

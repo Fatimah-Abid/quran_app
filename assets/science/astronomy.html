@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: "Open Sans", serif;
+  font-optical-sizing: auto;
+            background-color: #f9f9f9;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .card {
+            background-color: #d4edda; /* Light green background */
+            border: 1px solid #c3e6cb; /* Slightly darker green border */
+            border-radius: 8px; /* Rounded corners */
+            padding: 20px;
+            margin-bottom: 20px; /* Space between cards */
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+        }
+
+        .card p {
+            color: #000; /* Black text for verse and translation */
+            line-height: 1.6; /* Improved readability */
+            margin: 10px 0; /* Space between paragraphs */
+        }
+
+        .card h3 {
+            color: #155724; /* Darker green for headings */
+            margin-top: 0; /* No extra space at the top of the heading */
+        }
+         h1 {
+            color: #155724; /* Darker green for headings */
+            margin-top: 0; /* No extra space at the top of the heading */
+            text-align: center;
+        }
+        h3 {
+            color: #155724; /* Darker green for headings */
+            margin-top: 0; /* No extra space at the top of the heading */
+            text-align:left;
+            text-size-adjust: 1px;
+        }
+        h4 {
+            
+            text-align: center;
+            background-color: #d3d3d3;
+           
+        }
+        p.arabic {
+            font-family: 'Amiri', serif; /* Arabic-friendly font */
+            font-size: 24px; /* Bigger size */
+            font-weight: bold; /* Bold text */
+            text-align: center; /* Center alignment */
+            direction: rtl; /* Right to Left direction */
+        }
+        p.translation {
+            font-family: 'Merriweather', serif; /* Elegant readable font */
+            font-size: 18px; /* Smaller than Arabic text */
+            font-style: italic; /* Italic for translation */
+            text-align: center; /* Center alignment */
+            color: #333; /* Slightly dark grey */
+        }
+        .toc-content {
+            display: none;
+            background-color: #d3d3d3;
+            padding: 10px;
+            text-align: right;
+        }
+        .toc-content ul {
+            list-style: none;
+            padding: 0;
+        }
+        .toc-content li {
+            text-align: left;
+            padding: 5px 0;
+        }
+        .toc-content a {
+            color: black;
+            text-decoration: none;
+            display: block;
+            margin: 5px 0;
+        }
+        .content {
+            margin-left: 220px;
+            padding: 20px;
+            flex-grow: 1;
+        }
+    .cardd{
+        background-color: grey; 
+        border: 1px  #0a0e0bb4; /* Slightly darker green border */
+        border-radius: 2px; /* Rounded corners */
+        padding: 20px;
+        margin-bottom: 20px; /* Space between cards */
+       
+    }
+    .cardd p {
+        color: #000; /* Black text for verse and translation */
+        line-height: 1.6; /* Improved readability */
+        margin: 10px 0; /* Space between paragraphs */
+    }
+ p.ayas{
+    font-family: 'Amiri', serif; /* Arabic-friendly font */
+    font-size: 24px; /* Bigger size */
+    font-weight: bold; /* Bold text */
+    text-align: center; /* Center alignment */
+    direction: rtl; /* Right to Left direction */
+}
+    </style>
+
+    <script>
+        function toggleTOC() {
+            var content = document.getElementById("toc-content");
+            if (content.style.display === "none" || content.style.display === "") {
+                content.style.display = "block";
+            } else {
+                content.style.display = "none";
+            }
+        }
+    </script>
+</head>
+<body>
+<h1> Astronomy</h1> 
+<p>
+    In the field of Astronomy if you ask a scientist that... how was our universe formed?
+    How did it come into existence? He will tell you about the Big Bang Theory that
+    initially the whole universe was one ‘Primary Nebula’. Then there was a secondary
+    separation which gave rise to galaxies, which further split to form things such as our
+   solar system, which gave rise to planets, the Sun and the present Earth which we
+    live in.
+</p>
+<br>
+<br>
+<h3 id="bigbang">Creation Of The Universe: The Big Bang Theory</h3>
+
+<div class="card">
+   
+<p class="arabic"> 
+    أَوَلَمْ يَرَ ٱلَّذِينَ كَفَرُوٓا۟ أَنَّ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضَ كَانَتَا رَتْقًۭا فَفَتَقْنَـٰهُمَا ۖ وَجَعَلْنَا مِنَ ٱلْمَآءِ كُلَّ شَىْءٍ حَىٍّ ۖ أَفَلَا يُؤْمِنُونَ (٣٠)
+</p>
+<br>
+<p class="translation"> "Do the disbelievers not realize that the heavens and earth were ˹once˺ one mass then We split them apart? And We created from water every living thing. Will they not then believe?"
+
+    <br><b>Quran(21:30)</b>
+</p>
+
+</div>
+<p> 
+    This verse of the Holy Qur'an speaks about the Big Bang Theory, in a nutshell.
+Imagine, what we came to know today, the Holy Qur'an mentions 1400 years ago.
+</p>
+<br>
+<br><hr><br>
+
+<h3 id="galaxies">There Was An Initial Gaseous  Mass Before The Creation OF Galaxies</h3>
+<br>
+<p>And the Qur'an also says in Surah Fussilat, that:</p>
+
+<br>
+<div class="card">
+<p class="arabic">ثُمَّ ٱسْتَوَىٰٓ إِلَى ٱلسَّمَآءِ وَهِىَ دُخَانٌۭ فَقَالَ لَهَا وَلِلْأَرْضِ ٱئْتِيَا طَوْعًا أَوْ كَرْهًۭا قَالَتَآ أَتَيْنَا طَآئِعِينَ (١١)</p>
+<p class="translation">" Then He turned towards the heaven when it was ˹still like˺ smoke, saying to it and to the earth, ‘Submit, willingly or unwillingly.’ They both responded, ‘We submit willingly.’"
+    <br> <b>Quran (41:11)</b>
+</p></div>
+<p>The Arabic word used here is ‘Dukhan’, which means ‘Smoke’. If you ask a scientist,
+    he will tell you that the universe before it was formed, the celestial matter, it was in
+    the state of ‘gas’, and the Arabic word ‘Dukhan’ which means Smoke, is more
+    scientifically correct than mere ‘gas’.<b> And according to Stephen Hawkins, who is a
+    very famous scientist, he said “the discovery of bridges of matter in the space is the
+    biggest discovery of this century which gives us indisputable evidence of the
+    creation, of the universe and the Big Bang Theory”</b></p>
+<br><hr><br>
+    <h3 id="shape"> The Spherical Shape Of The Earth</h3>
+<br>
+<p>
+    Previously the people thought that the world we live in, it is flat and they were afraid
+to venture too far, lest they would fall over. It was only in 1577, when Sir Francis
+Drake when he sailed around the earth he proved that the world was spherical.
+<br>
+The Qur'an mentions in Surah Luqman
+</p>
+<div class="card">
+<p class="arabic">أَلَمْ تَرَ أَنَّ ٱللَّهَ يُولِجُ ٱلَّيْلَ فِى ٱلنَّهَارِ وَيُولِجُ ٱلنَّهَارَ فِى ٱلَّيْلِ</p>
+<p class="translation">" It is Allah , who merges the night into the day and merges the
+    day into the night"
+    <br> <b>Quran (31:29)</b>
+</p></div>
+
+<p>
+    Merging is a slow and gradual process. The night slowly and gradually changes to
+day, and the day slowly and gradually changes to night. This phenomena is only
+possible if the shape of the earth is spherical, It’s not possible if it is flat. If it was flat
+there will be a sudden change.<br>The Qur'an says in Surah Az-Zumar
+</p>
+
+<div class="card">
+<p class="arabic">خَلَقَ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضَ بِٱلْحَقِّ ۖ يُكَوِّرُ ٱلَّيْلَ عَلَى ٱلنَّهَارِ وَيُكَوِّرُ ٱلنَّهَارَ عَلَى ٱلَّيْلِ ۖ وَسَخَّرَ ٱلشَّمْسَ وَٱلْقَمَرَ ۖ كُلٌّۭ يَجْرِى لِأَجَلٍۢ مُّسَمًّى ۗ أَلَا هُوَ ٱلْعَزِيزُ ٱلْغَفَّـٰرُ (٥)</p>
+<p class="translation">" He created the heavens and the earth for a purpose. He wraps the night around the day, and wraps the day around the night. And He has subjected the sun and the moon, each orbiting for an appointed term. He is truly the Almighty, Most Forgiving."
+    <br> <b>Quran (39:05)</b>
+</p></div>
+<p>
+    The Arabic word used is, ‘Kawwaru’ which means overlapping or coiling. How you
+coil a turban around the head, How you overlap a turban around the head. This
+phenomena of the night overlapping and coiling over the day is only possible if the
+shape of the earth is spherical. It is not possible if the shape of earth is flat there will
+be a sudden change.
+<br><b>The Holy Qur'an further says in Surah Naziat</b>
+</p><br>
+
+<div class="card">
+    <p class="arabic">وَٱلْأَرْضَ بَعْدَ ذَٰلِكَ دَحَىٰهَآ (٣٠)</p>
+    <p class="translation">"As for the earth, He spread it out as well  "
+        <br> <b>Quran (79:30)</b>
+    </p></div>
+   <b> The Arabic word ‘Dahaha’ comes from root word ‘Duhya’, meaning an Egg-shape
+    and it does not refer to any normal Egg.</b> It specifically refers to the Egg of an Ostrich
+    and today we know that the world is not completely round like a ball, it is Geo
+    Spherical. It is slightly flattened from the top and bulging from the centre, it’s Geo
+    Spherical. And if you analyze the shape of the Egg of an Ostrich - it too is Geo
+    Spherical, slightly flattened from the top and bulging from the centre. So the Holy
+    Qur'an describes the exact ‘Geo Spherical earth’ 1400 years ago.
+    <div class="cardd">
+        <p>
+    The Arabic verb daḥa also suggests that the earth is egg-shaped. The noun form diḥya is still used in some Arab dialects to mean an egg. Based on 2:29, 41:9-12, and 79:27-33, Allah ordained both realms, then formed the earth and created its provisions, then formed the heaven into seven heavens—all in six ˹heavenly˺ Days
+</p> </div>
+<br><hr><br>
+
+<h3 id="light"> Light Of The Moon Is Reflected Light</h3>
+<br>
+<p> Previously we thought that the light of the Moon is its own light. It’s recently we
+    discovered that the light of the Moon is reflected light of the Sun.<br><b>The Qur'an says in Surah Furqan</b></p>
+<div class="card">
+    <p class="arabic">تَبَارَكَ ٱلَّذِى جَعَلَ فِى ٱلسَّمَآءِ بُرُوجًۭا وَجَعَلَ فِيهَا سِرَٰجًۭا وَقَمَرًۭا مُّنِيرًۭا (٦١)</p>
+    <p class="translation"> " Blessed is the One Who has placed constellations in the sky, as well as a ˹radiant˺ lamp and a luminous moon"
+        <br> <b>Quran (25:61)</b>
+    </p></div>
+    <p>The Qur'an says in Surah Yunus</p>
+<p class="translation">“It is Allah who has created the Sun as a shining glory and the Moon having a
+    reflection of light.”</p>
+    <div class="card">
+        <p class="arabic">هُوَ ٱلَّذِى جَعَلَ ٱلشَّمْسَ ضِيَآءًۭ وَٱلْقَمَرَ نُورًۭا وَقَدَّرَهُۥ مَنَازِلَ لِتَعْلَمُوا۟ عَدَدَ ٱلسِّنِينَ وَٱلْحِسَابَ ۚ مَا خَلَقَ ٱللَّهُ ذَٰلِكَ إِلَّا بِٱلْحَقِّ ۚ يُفَصِّلُ ٱلْـَٔايَـٰتِ لِقَوْمٍۢ يَعْلَمُونَ (٥)</p>
+        <p class="translation">" He is the One Who made the sun a radiant source and the moon a reflected light, with precisely ordained phases, so that you may know the number of years and calculation ˹of time˺. Allah did not create all this except for a purpose. He makes the signs clear for people of knowledge."
+            <br> <b>Quran (10:5)</b>
+        </p></div>
+<p>The similar message is repeated in Surah Nuh verse 15 and 16</p>
+    <div class="card">
+        <p class="arabic">أَلَمْ تَرَوْا۟ كَيْفَ خَلَقَ ٱللَّهُ سَبْعَ سَمَـٰوَٰتٍۢ طِبَاقًۭا (١٥)</p>
+        <p class="translation">" Do you not see how Allah created seven heavens, one above the other"
+            <br> <b>Quran (71:15)</b>
+        </p><br>
+        <p class="arabic">
+            وَجَعَلَ ٱلْقَمَرَ فِيهِنَّ نُورًۭا وَجَعَلَ ٱلشَّمْسَ سِرَاجًۭا (١٦)
+        
+        </p>
+        <p class="translation">" placing the moon within them as a ˹reflected˺ light, and the sun as a ˹radiant˺ lamp?"
+            <br> <b>Quran (71:16)</b>
+        </p>
+
+    </div>
+    <p>
+        The Arabic word for Sun is ‘Shams’. It's always described either as ‘Siraj’ meaning a
+torch, or ‘Wahaj’ meaning a blazing lamp, or ‘Diya’ meaning a shining glory.<br>
+The Moon, the Arabic word is ‘Qamar’. It's always described as ‘Munir’, meaning
+borrowed light or ‘Noor’, which is a reflection of light. Nowhere is the moon light
+described as ‘Siraj’ or ‘Wahaj’ or ‘Diya’ always as ‘Munir’ or ‘Noor’ that's borrowed
+light or a reflection of light.<br><br>
+The Qur'an says in Surah Tariq
+    </p>
+
+        <div class="card">
+            <p class="arabic">ٱلنَّجْمُ ٱلثَّاقِبُ (٣)</p>
+            <p class="translation">"˹It is the star of piercing brightness. "
+                <br> <b>Quran (86:3)</b>
+            </p></div>
+            <p> The Arabic word for the Star is ‘Najm'. It is described as ‘Saqib’ its light is described
+                as ‘Saqib’. It pierces the darkness and consumes itself.
+                </p><hr><br>
+
+<h3 id="planet"> The Sun And The Planets Rotate</h3>
+<p>Previously the Europeans, they thought that the Earth stood dead, in the centre of
+    the Universe and all the planets including the Sun, it revolved around the earth. It
+    was known as the theory of 'Geocentrism'. It was believed by Ptolemy in the second
+    century BC, and was believed till as late as 16th century, until Copernicus said that
+    the Earth and the planets revolve around the Sun. And later on, in 1609 Yuhanas
+    Kepler wrote in his book, ‘Astronomia Nova’ … that not only do the earth and the
+    planets revolve around the Sun, they also rotate about their own axis.
+<br>
+But the Holy Qur'an says in Surah Al-Anbiya
+</p>
+            <div class="card">
+                <p class="arabic">وَهُوَ ٱلَّذِى خَلَقَ ٱلَّيْلَ وَٱلنَّهَارَ وَٱلشَّمْسَ وَٱلْقَمَرَ ۖ كُلٌّۭ فِى فَلَكٍۢ يَسْبَحُونَ (٣٣)</p>
+                <p class="translation">" And He is the One Who created the day and the night, the sun and the moon—each travelling in an orbit."
+                    <br> <b>Quran (21:33)</b>
+                </p></div>
+<p>The Arabic word ‘Yasbahoon’, is derived from the word ‘Sabaha’, which describes
+    the motion of a moving body. If I say that a man is doing ‘Sabaha’ on the ground, it
+    will not mean that he is rolling, it will mean he is either walking or running. If I say a
+    person is doing ‘Sabaha’ in the water, it will not mean he is floating, it will mean he is
+    swimming. Similarly, when the Qur'an uses the word ‘Yasbahoon’ derived from
+    ‘Sabaha’, for a celestial body it will not mean… it is flying, it will mean, it is rotating
+    about its own axis. And today we have come to know with the help of an equipment,
+    we can have the image of the Sun on the table top, and we see there are black spots
+    and it takes approximately 25 days for these black spots to complete one rotation
+    indicating that the Sun takes approximately 25 days to complete one rotation.
+    Can you imagine the Qur'an speaks about the rotation and the revolution of the Sun
+    1400 years ago, which science has discovered today.<br> The Holy Qur'an says in Surah Yasin</p>
+
+
+                <div class="card">
+                    <p class="arabic">لَا ٱلشَّمْسُ يَنۢبَغِى لَهَآ أَن تُدْرِكَ ٱلْقَمَرَ وَلَا ٱلَّيْلُ سَابِقُ ٱلنَّهَارِ ۚ وَكُلٌّۭ فِى فَلَكٍۢ يَسْبَحُونَ (٤٠)</p>
+                    <p class="translation">" It is not for the sun to catch up with the moon,1 nor does the night outrun the day. Each is travelling in an orbit of their own."
+                        <br> <b>Quran (36:40)</b>
+                    </p></div>
+
+                    <p> What does the Qur'an mean by saying it is not permitted for the Sun to catch up with
+                        the Moon. Previously people thought that the orbit of the Sun and the Moon was the
+                        same. But Qur'an gives the indication… No! the orbit of the Sun and the Moon, is
+                        different. The question of catching up does not arise and each of them, the Sun and
+                        the Moon, they rotate as well as revolve.<br> The Qur'an says in Surah Yasin</p>
+
+                    <div class="card">
+                        <p class="arabic">وَٱلشَّمْسُ تَجْرِى لِمُسْتَقَرٍّۢ لَّهَا ۚ ذَٰلِكَ تَقْدِيرُ ٱلْعَزِيزِ ٱلْعَلِيمِ (٣٨)</p>
+                        <p class="translation">" The sun travels for its fixed term. That is the design of the Almighty, All-Knowing."
+                            <br> <b>Quran (36:38)</b>
+                        </p></div>
+<p>The Arabic word, ‘Mustakar’, means to a place determined, for a period determined.
+    Today science has come to know that the Sun, along with the Solar system, it is
+    going towards a point in the Universe which the scientists call as the ‘Solar Apex’.
+    And it's moving at a speed of 12 miles per second, and it is going to a point which
+    they call as ‘A point in the constellation of Hercules’.<br><br>This same message is repeated
+    in Surah Rad</p>
+                        <div class="card">
+                            <p class="arabic">ٱللَّهُ ٱلَّذِى رَفَعَ ٱلسَّمَـٰوَٰتِ بِغَيْرِ عَمَدٍۢ تَرَوْنَهَا ۖ ثُمَّ ٱسْتَوَىٰ عَلَى ٱلْعَرْشِ ۖ وَسَخَّرَ ٱلشَّمْسَ وَٱلْقَمَرَ ۖ كُلٌّۭ يَجْرِى لِأَجَلٍۢ مُّسَمًّۭى ۚ يُدَبِّرُ ٱلْأَمْرَ يُفَصِّلُ ٱلْـَٔايَـٰتِ لَعَلَّكُم بِلِقَآءِ رَبِّكُمْ تُوقِنُونَ (٢)</p>
+                            <p class="translation">" It is Allah Who has raised the heavens without pillars—as you can see—then established Himself on the Throne. He has subjected the sun and the moon, each orbiting for an appointed term. He conducts the whole affair. He makes the signs clear so that you may be certain of the meeting with your Lord."
+                                <br> <b>Quran (13:2)</b>
+                            </p></div>
+<p>In Surah Fatir</p>
+
+                            <div class="card">
+                                <p class="arabic">يُولِجُ ٱلَّيْلَ فِى ٱلنَّهَارِ وَيُولِجُ ٱلنَّهَارَ فِى ٱلَّيْلِ وَسَخَّرَ ٱلشَّمْسَ وَٱلْقَمَرَ كُلٌّۭ يَجْرِى لِأَجَلٍۢ مُّسَمًّۭى ۚ ذَٰلِكُمُ ٱللَّهُ رَبُّكُمْ لَهُ ٱلْمُلْكُ ۚ وَٱلَّذِينَ تَدْعُونَ مِن دُونِهِۦ مَا يَمْلِكُونَ مِن قِطْمِيرٍ (١٣)</p>
+                                <p class="translation">" He merges the night into the day and the day into the night, and has subjected the sun and the moon, each orbiting for an appointed term. That is Allah—your Lord! All authority belongs to Him. But those ˹idols˺ you invoke besides Him do not possess even the skin of a date stone"
+                                    <br> <b>Quran (35:13)</b>
+                                </p></div>
+<p>In Surah Luqman
+
+</p>
+
+                             
+<div class="card">
+                                    <p class="arabic">إِنَّ ٱلَّذِينَ يَتْلُونَ كِتَـٰبَ ٱللَّهِ وَأَقَامُوا۟ ٱلصَّلَوٰةَ وَأَنفَقُوا۟ مِمَّا رَزَقْنَـٰهُمْ سِرًّۭا وَعَلَانِيَةًۭ يَرْجُونَ تِجَـٰرَةًۭ لَّن تَبُورَ (٢٩)</p>
+                                    <p class="translation">" Surely those who recite the Book of Allah, establish prayer, and donate from what We have provided for them—secretly and openly—˹can˺ hope for an exchange that will never fail"
+                                        <br> <b>Quran (31:29)</b>
+                                    </p></div>
+
+                                    <p>In Surah Al-Zumar</p>
+
+
+                                    <div class="card">
+                                        <p class="arabic">خَلَقَ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضَ بِٱلْحَقِّ ۖ يُكَوِّرُ ٱلَّيْلَ عَلَى ٱلنَّهَارِ وَيُكَوِّرُ ٱلنَّهَارَ عَلَى ٱلَّيْلِ ۖ وَسَخَّرَ ٱلشَّمْسَ وَٱلْقَمَرَ ۖ كُلٌّۭ يَجْرِى لِأَجَلٍۢ مُّسَمًّى ۗ أَلَا هُوَ ٱلْعَزِيزُ ٱلْغَفَّـٰرُ (٥)</p>
+                                        <p class="translation">" He created the heavens and the earth for a purpose. He wraps the night around the day, and wraps the day around the night. And He has subjected the sun and the moon, each orbiting for an appointed term. He is truly the Almighty, Most Forgiving"
+                                            <br> <b>Quran (39:05)</b>
+                                        </p></div>
+
+                                        <P>The Qur'an says in Surah Dhariat</P>
+                                        <div class="card">
+                                            <p class="arabic">وَٱلسَّمَآءَ بَنَيْنَـٰهَا بِأَيْي۟دٍۢ وَإِنَّا لَمُوسِعُونَ (٤٧)</p>
+                                            <p class="translation">" <b>We built the universe with great might, and We are certainly expanding it.</b>"
+                                                <br> <b>Quran (51:47)</b>
+                                            </p></div>
+            <p>The Arabic word ‘Musioona’ means expanding universe, the vastness of space.
+              <b>  Edwin Aero, who is a famous scientist, he discovered and said that ‘the universe is
+                expanding’. The galaxies are receding from one another which the Qur'an has
+                mentioned 1400 years ago.</b></p><hr>
+
+
+
+</body>
+</html>
